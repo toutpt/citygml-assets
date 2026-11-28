@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bibliothèque d'assets 3D — citygml-assets</title>
+  <link rel="stylesheet" href="./viewer.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js" } }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Bibliothèque d'assets 3D</h1>
+    <p>Archétypes TABULA en CityJSON 2.0 — <code>assets/typology/archetypes/</code></p>
+  </header>
+  <div id="layout">
+    <aside id="library">
+      <h2>Assets</h2>
+      <ul id="asset-list"></ul>
+    </aside>
+    <main id="stage">
+      <canvas id="canvas"></canvas>
+      <section id="info" hidden>
+        <h2 id="info-title"></h2>
+        <dl id="info-attributes"></dl>
+      </section>
+      <p id="placeholder">Sélectionnez un asset dans la bibliothèque.</p>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
