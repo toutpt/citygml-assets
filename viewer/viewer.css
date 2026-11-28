@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #14171c;
+  color: #e8eaed;
+}
+header {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #2a2f37;
+}
+header h1 { font-size: 1.1rem; margin: 0; }
+header p { margin: 0.25rem 0 0; color: #9aa3af; font-size: 0.85rem; }
+header code { background: #232830; padding: 0.1rem 0.35rem; border-radius: 4px; }
+
+#layout { display: flex; height: calc(100vh - 72px); }
+
+#library {
+  width: 280px;
+  overflow-y: auto;
+  border-right: 1px solid #2a2f37;
+  padding: 0.75rem;
+}
+#library h2 { font-size: 0.85rem; text-transform: uppercase; color: #9aa3af; margin: 0 0 0.5rem; }
+#asset-list { list-style: none; margin: 0; padding: 0; }
+#asset-list li {
+  padding: 0.55rem 0.7rem;
+  margin-bottom: 0.4rem;
+  background: #1c2128;
+  border: 1px solid #2a2f37;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#asset-list li:hover { border-color: #4b5563; }
+#asset-list li.selected { border-color: #4f8ef7; background: #1f2937; }
+#asset-list .name { font-weight: 600; font-size: 0.9rem; }
+#asset-list .code { color: #4f8ef7; font-size: 0.8rem; }
+
+#stage { position: relative; flex: 1; }
+#canvas { width: 100%; height: 100%; display: block; }
+#placeholder {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  color: #6b7280; pointer-events: none;
+}
+#info {
+  position: absolute; top: 1rem; right: 1rem;
+  width: 260px; max-height: calc(100% - 2rem); overflow-y: auto;
+  background: rgba(20, 23, 28, 0.92);
+  border: 1px solid #2a2f37; border-radius: 8px;
+  padding: 0.75rem 1rem;
+}
+#info h2 { font-size: 0.95rem; margin: 0 0 0.5rem; }
+#info dl { margin: 0; font-size: 0.82rem; }
+#info dt { color: #9aa3af; margin-top: 0.35rem; }
+#info dd { margin: 0; word-break: break-word; }

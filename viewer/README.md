@@ -2,6 +2,21 @@
 
 Visualiseur web 3D de la collection `assets/` et des villes produites (`cities/`).
 
+## Bibliothèque d'assets (en place)
+
+Page statique listant les archétypes CityJSON de `assets/typology/archetypes/` avec une
+prévisualisation 3D (Three.js embarqué dans `viewer/vendor/`, aucun CDN requis).
+
+Lancer depuis la racine du dépôt :
+
+```
+npm run viewer
+# puis ouvrir http://localhost:8080/viewer/
+```
+
+Le serveur statique (`viewer/serve.mjs`) sert la racine du dépôt et expose
+`GET /api/archetypes`, la liste des archétypes construite à partir des fichiers.
+
 ## Décision retenue (28 novembre 2026)
 
 * **Client 3DCityDB** : on utilise le client web map officiel de la 3D City Database (basé sur Cesium), connecté à une 3D City Database v5 (PostgreSQL/PostGIS).
