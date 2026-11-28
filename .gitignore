@@ -1,0 +1,13 @@
+# Données sources brutes volumineuses (téléchargées, non versionnées)
+cities/*/data/raw/
+cities/*/data/tmp/
+
+# Artefacts générés volumineux
+*.city.jsonl
+!assets/**/*.city.jsonl
+
+# Environnements
+node_modules/
+__pycache__/
+*.pyc
+.venv/
