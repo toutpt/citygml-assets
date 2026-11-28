@@ -2,10 +2,8 @@
 
 Visualiseur web 3D de la collection `assets/` et des villes produites (`cities/`).
 
-Cible :
+## Décision retenue (28 novembre 2026)
 
-- charger les modèles **CityJSON 2.0** (et CityGML 3.0 via conversion) ;
-- navigation 3D (orbite, zoom, recherche) ;
-- **clic sur un objet → fiche sémantique** : code typologie TABULA, hauteur, fonction, ID-RNB, lien vers l'archétype d'origine quand le bâtiment est une instance de géométrie implicite.
-
-Le choix de la stack (three.js + loader CityJSON, CesiumJS, client 3DCityDB…) est tranché en phase 2 (`docs/spec/`).
+* **Client 3DCityDB** : on utilise le client web map officiel de la 3D City Database (basé sur Cesium), connecté à une 3D City Database v5 (PostgreSQL/PostGIS).
+* Les modèles CityGML 3.0 / CityJSON 2.0 produits sont importés dans la 3DCityDB avec l'importeur officiel, puis servis par le client web.
+* Fonctionnalités attendues : navigation 3D, recherche, et clic sur un objet pour afficher sa fiche sémantique (code TABULA, hauteur, fonction, ID-RNB, archétype d'origine quand le bâtiment est une instance de géométrie implicite).
