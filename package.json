@@ -5,6 +5,10 @@
   "type": "module",
   "description": "French TABULA building archetypes as CityGML 3.0 assets, a 3DCityDB viewer, and the pilot city 44650 Corcoué-sur-Logne",
   "scripts": {
-    "fetch:schemas": "node assets/citygml/fetch_schemas.mjs"
+    "fetch:schemas": "node assets/citygml/fetch_schemas.mjs",
+    "validate:gml": "node assets/citygml/validate_gml.mjs"
+  },
+  "devDependencies": {
+    "xmllint-wasm": "^5.3.0"
   }
 }

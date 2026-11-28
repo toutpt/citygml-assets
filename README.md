@@ -22,7 +22,7 @@ Collection française d'archétypes de bâtiments en **CityGML 3.0** (dernière 
 
 ## Schémas XSD
 
-Les schémas XSD officiels de CityGML 3.0 ne sont **pas embarqués** dans ce dépôt : on référence les sources officielles en ligne et on les télécharge à la volée pour valider les fichiers produits (voir `assets/README.md`).
+Les schémas XSD officiels de CityGML 3.0 ne sont **pas embarqués** dans ce dépôt : on référence les sources officielles en ligne et on les télécharge à la volée pour valider les fichiers produits (voir `assets/README.md`). Lancer `npm run validate:gml` pour valider tous les fichiers `.gml` de `assets/` et `cities/` contre le `CityGML.xsd` mis en cache (le lancement de `fetch:schemas` est automatique si le cache est absent ; des chemins ou globs peuvent être passés en argument pour une sélection).
 
 ## Sources de données ouvertes (France)
 
