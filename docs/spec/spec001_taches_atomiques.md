@@ -23,17 +23,17 @@ integrations: []
 | A1 | Modele de donnees d'un archetype LOD2 ImplicitGeometry (structure GML + CityJSON) | `assets/typology/template_archetype.gml` + `.cityjson` | a faire |
 | A2 | Script de generation d'un archetype parametrique (empreinte, hauteur, type de toit) | `assets/typology/scripts/generate_archetype.mjs` | a faire |
 | A3 | Premiers archetypes prioritaires SFH avant 1948 et 1949 a 1967 | 2 archetypes CityGML + CityJSON | a faire |
-| A4 | Boucle sur les 36 classes TABULA (checklist) | `assets/typology/checklist_typologie_fr.md` cochee | a faire |
+| A4 | Boucle sur les 36 classes TABULA (checklist) | `assets/typology/checklist_typologie_fr.md` cochee | fait |
 
 ## B. Pipeline ville pilote 44650
 
 | ID | Tache | Livrable | Statut |
 |---|---|---|---|
-| B1 | Script de telechargement BD TOPO WFS (batiments, hauteurs) pour le perimetre bourg | `cities/44650-corcoue-sur-logne/scripts/fetch_bdtopo.mjs` | a faire |
-| B2 | Script de recuperation cadastre (emprises au sol) | `cities/44650-corcoue-sur-logne/scripts/fetch_cadastre.mjs` | a faire |
-| B3 | Script d'appatriement RNB (ID batiment) | `cities/44650-corcoue-sur-logne/scripts/fetch_rnb.mjs` | a faire |
-| B4 | Script de classification TABULA et instanciation des archetypes | `cities/44650-corcoue-sur-logne/scripts/generate_city.mjs` | a faire |
-| B5 | Export CityGML 3.0 + CityJSON 2.0 de la ville pilote | `cities/44650-corcoue-sur-logne/model/` | a faire |
+| B1 | Script de telechargement BD TOPO WFS (batiments, hauteurs) pour le perimetre bourg | `cities/44650-corcoue-sur-logne/scripts/fetch_bdtopo.mjs` | fait |
+| B2 | Script de recuperation cadastre (emprises au sol) | `cities/44650-corcoue-sur-logne/scripts/fetch_cadastre.mjs` | fait |
+| B3 | Script d'appatriement RNB (ID batiment) | `cities/44650-corcoue-sur-logne/scripts/fetch_rnb.mjs` | fait |
+| B4 | Script de classification TABULA et instanciation des archetypes | `cities/44650-corcoue-sur-logne/scripts/generate_city.mjs` | fait |
+| B5 | Export CityGML 3.0 + CityJSON 2.0 de la ville pilote | `cities/44650-corcoue-sur-logne/model/` | fait |
 
 ## C. Validation
 

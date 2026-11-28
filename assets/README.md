@@ -2,7 +2,7 @@
 
 Deux collections d'assets, alignées sur la dernière version du standard **OGC CityGML 3.0** :
 
-* **`typology/`** : archétypes 3D de la typologie résidentielle française **TABULA/EPISCOPE** (suivi dans `checklist_typologie_fr.md`), modélisés en CityGML 3.0 LOD2 avec `ImplicitGeometry` (géométrie d'archétype + matrice d'instanciation) et le code TABULA en attribut sémantique. Exportés aussi en **CityJSON 2.0**. Le générateur paramétrique `typology/scripts/generate_archetype.mjs` produit les archétypes (4 SFH prioritaires dans `typology/archetypes/`, voir `typology/README.md`) à partir d'un type TABULA, d'une période et de dimensions (empreinte, hauteurs, type de toit) ; `typology/template_archetype.gml` / `.cityjson` documente le modèle d'archétype.
+* **`typology/`** : archétypes 3D de la typologie résidentielle française **TABULA/EPISCOPE** (suivi dans `checklist_typologie_fr.md`), modélisés en CityGML 3.0 LOD2 avec `ImplicitGeometry` (géométrie d'archétype + matrice d'instanciation) et le code TABULA en attribut sémantique. Exportés aussi en **CityJSON 2.0**. Le générateur paramétrique `typology/scripts/generate_archetype.mjs` produit les archétypes (les 36 classes TABULA — 4 types × 9 périodes — dans `typology/archetypes/`, voir `typology/README.md`) à partir d'un type TABULA, d'une période et de dimensions (empreinte, hauteurs, type de toit) ; `typology/template_archetype.gml` / `.cityjson` documente le modèle d'archétype.
 * **`citygml/`** : pointeurs vers les schémas officiels CityGML 3.0 / CityJSON 2.0 et jeux d'exemples pour valider les outils.
 
 ## Schémas XSD (décision du 28 novembre 2026)
