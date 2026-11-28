@@ -1,0 +1,434 @@
+{
+  "type": "CityJSON",
+  "version": "2.0",
+  "metadata": {
+    "title": "Archétype TABULA SFH 2000 à 2005 (SFH.07) — CityJSON 2.0 export",
+    "referenceSystem": "http://www.opengis.net/def/crs/EPSG/0/2154",
+    "geographicalExtent": [
+      2399995,
+      6699995,
+      0,
+      2400024,
+      6700005,
+      4
+    ]
+  },
+  "transform": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "translate": [
+      0,
+      0,
+      0
+    ]
+  },
+  "CityObjects": {
+    "bldg-instance-1": {
+      "type": "Building",
+      "attributes": {
+        "archetypeId": "SFH_2000-2005",
+        "tabulaCode": "SFH.07",
+        "tabulaType": "SFH",
+        "constructionPeriod": "2000 à 2005",
+        "roofType": "GABLED_ROOF",
+        "storeysAboveGround": 2,
+        "dimensions": {
+          "length": 10,
+          "width": 8,
+          "wallHeight": 2.5,
+          "ridgeHeight": 4
+        },
+        "source": "TABULA/EPISCOPE",
+        "implicitGeometryMatrix": [
+          1,
+          0,
+          0,
+          2400000,
+          0,
+          1,
+          0,
+          6700000,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "geometry": [
+        {
+          "type": "Solid",
+          "lod": "2",
+          "boundaries": [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                0
+              ],
+              [
+                0,
+                1,
+                5,
+                4,
+                0
+              ],
+              [
+                1,
+                2,
+                6,
+                5,
+                1
+              ],
+              [
+                2,
+                3,
+                7,
+                6,
+                2
+              ],
+              [
+                3,
+                0,
+                4,
+                7,
+                3
+              ],
+              [
+                4,
+                5,
+                9,
+                8,
+                4
+              ],
+              [
+                6,
+                7,
+                8,
+                9,
+                6
+              ],
+              [
+                4,
+                7,
+                8,
+                4
+              ],
+              [
+                6,
+                5,
+                9,
+                6
+              ]
+            ]
+          ],
+          "semantics": {
+            "surfaces": [
+              {
+                "type": "GroundSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "RoofSurface"
+              },
+              {
+                "type": "RoofSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              }
+            ],
+            "values": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "bldg-instance-2": {
+      "type": "Building",
+      "attributes": {
+        "archetypeId": "SFH_2000-2005",
+        "tabulaCode": "SFH.07",
+        "tabulaType": "SFH",
+        "constructionPeriod": "2000 à 2005",
+        "roofType": "GABLED_ROOF",
+        "storeysAboveGround": 2,
+        "dimensions": {
+          "length": 10,
+          "width": 8,
+          "wallHeight": 2.5,
+          "ridgeHeight": 4
+        },
+        "source": "TABULA/EPISCOPE",
+        "implicitGeometryMatrix": [
+          0,
+          -1,
+          0,
+          2400020,
+          1,
+          0,
+          0,
+          6700000,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "geometry": [
+        {
+          "type": "Solid",
+          "lod": "2",
+          "boundaries": [
+            [
+              [
+                10,
+                11,
+                12,
+                13,
+                10
+              ],
+              [
+                10,
+                11,
+                15,
+                14,
+                10
+              ],
+              [
+                11,
+                12,
+                16,
+                15,
+                11
+              ],
+              [
+                12,
+                13,
+                17,
+                16,
+                12
+              ],
+              [
+                13,
+                10,
+                14,
+                17,
+                13
+              ],
+              [
+                14,
+                15,
+                19,
+                18,
+                14
+              ],
+              [
+                16,
+                17,
+                18,
+                19,
+                16
+              ],
+              [
+                14,
+                17,
+                18,
+                14
+              ],
+              [
+                16,
+                15,
+                19,
+                16
+              ]
+            ]
+          ],
+          "semantics": {
+            "surfaces": [
+              {
+                "type": "GroundSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "RoofSurface"
+              },
+              {
+                "type": "RoofSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              }
+            ],
+            "values": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "vertices": [
+    [
+      2399995,
+      6699996,
+      0
+    ],
+    [
+      2400005,
+      6699996,
+      0
+    ],
+    [
+      2400005,
+      6700004,
+      0
+    ],
+    [
+      2399995,
+      6700004,
+      0
+    ],
+    [
+      2399995,
+      6699996,
+      2.5
+    ],
+    [
+      2400005,
+      6699996,
+      2.5
+    ],
+    [
+      2400005,
+      6700004,
+      2.5
+    ],
+    [
+      2399995,
+      6700004,
+      2.5
+    ],
+    [
+      2399995,
+      6700000,
+      4
+    ],
+    [
+      2400005,
+      6700000,
+      4
+    ],
+    [
+      2400024,
+      6699995,
+      0
+    ],
+    [
+      2400024,
+      6700005,
+      0
+    ],
+    [
+      2400016,
+      6700005,
+      0
+    ],
+    [
+      2400016,
+      6699995,
+      0
+    ],
+    [
+      2400024,
+      6699995,
+      2.5
+    ],
+    [
+      2400024,
+      6700005,
+      2.5
+    ],
+    [
+      2400016,
+      6700005,
+      2.5
+    ],
+    [
+      2400016,
+      6699995,
+      2.5
+    ],
+    [
+      2400020,
+      6699995,
+      4
+    ],
+    [
+      2400020,
+      6700005,
+      4
+    ]
+  ]
+}
