@@ -7,7 +7,7 @@ Archétypes 3D de la typologie résidentielle française TABULA/EPISCOPE, modél
 ```
 typology/
 ├── poc/                       spike historique (ne pas modifier)
-├── archetypes/                archétypes produits (4 SFH prioritaires)
+├── archetypes/                archétypes produits (9 SFH produits)
 ├── scripts/generate_archetype.mjs   générateur paramétrique
 ├── template_archetype.gml / .cityjson   modèle d'archétype documenté
 └── checklist_typologie_fr.md  suivi des 36 classes TABULA
@@ -42,6 +42,11 @@ Paramètres géométriques : `--length` (m), `--width` (m), `--wall-height` (m),
 | `archetypes/sfh_1949-1967` | SFH.02 | 1949 à 1967 | 9 × 7 m | 2,8 m | 4,5 m |
 | `archetypes/sfh_1968-1974` | SFH.03 | 1968 à 1974 | 10 × 8 m | 2,6 m | 4,2 m |
 | `archetypes/sfh_1975-1981` | SFH.04 | 1975 à 1981 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/sfh_1982-1989` | SFH.05 | 1982 à 1989 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/sfh_1990-1999` | SFH.06 | 1990 à 1999 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/sfh_2000-2005` | SFH.07 | 2000 à 2005 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/sfh_2006-2012` | SFH.08 | 2006 à 2012 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/sfh_apres2012` | SFH.09 | après 2012 | 10 × 8 m | 2,5 m | 4 m |
 
 ## Validation
 
