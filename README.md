@@ -56,7 +56,7 @@ citygml-assets/
 | Phase | Artefact | Statut |
 |---|---|---|
 | 1. PRD | `docs/prd/prd001_typologie_citygml_viewer_corcoue.md` | brouillon + décisions enregistrées (28 novembre 2026) |
-| 2. Spécification technique | `docs/spec/` | à venir |
+| 2. Spécification technique | `docs/spec/` | brouillon (28 novembre 2026) |
 | 3. POC / code | assets + viewer + ville 44650 | à venir |
 | 4. QA | vérification de bout en bout | à venir |
 | 5. Docs | guides + changelog | à venir |
