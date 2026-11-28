@@ -72,17 +72,3 @@ export function bboxTo2154(bbox) {
   ];
 }
 
-// bbox = [minLon, minLat, maxLon, maxLat] of a geometry in EPSG:4326.
-export function bbox4326Of(geom) {
-  let minLon = Infinity, minLat = Infinity, maxLon = -Infinity, maxLat = -Infinity;
-  const walk = (c) => {
-    if (typeof c[0] === "number") {
-      minLon = Math.min(minLon, c[0]);
-      maxLon = Math.max(maxLon, c[0]);
-      minLat = Math.min(minLat, c[1]);
-      maxLat = Math.max(maxLat, c[1]);
-    } else c.forEach(walk);
-  };
-  walk(geom.coordinates);
-  return [minLon, minLat, maxLon, maxLat];
-}

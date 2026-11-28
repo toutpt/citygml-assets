@@ -20,9 +20,9 @@ integrations: []
 
 | ID | Tache | Livrable | Statut |
 |---|---|---|---|
-| A1 | Modele de donnees d'un archetype LOD2 ImplicitGeometry (structure GML + CityJSON) | `assets/typology/template_archetype.gml` + `.cityjson` | a faire |
-| A2 | Script de generation d'un archetype parametrique (empreinte, hauteur, type de toit) | `assets/typology/scripts/generate_archetype.mjs` | a faire |
-| A3 | Premiers archetypes prioritaires SFH avant 1948 et 1949 a 1967 | 2 archetypes CityGML + CityJSON | a faire |
+| A1 | Modele de donnees d'un archetype LOD2 ImplicitGeometry (structure GML + CityJSON) | `assets/typology/template_archetype.gml` + `.cityjson` | fait |
+| A2 | Script de generation d'un archetype parametrique (empreinte, hauteur, type de toit) | `assets/typology/scripts/generate_archetype.mjs` | fait |
+| A3 | Premiers archetypes prioritaires SFH avant 1948 et 1949 a 1967 | 2 archetypes CityGML + CityJSON | fait |
 | A4 | Boucle sur les 36 classes TABULA (checklist) | `assets/typology/checklist_typologie_fr.md` cochee | fait |
 
 ## B. Pipeline ville pilote 44650

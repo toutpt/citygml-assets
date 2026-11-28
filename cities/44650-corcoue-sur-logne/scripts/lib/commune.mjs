@@ -4,7 +4,8 @@ import { fetchJson } from "./http.mjs";
 import { lambert93, projectGeometry } from "./proj.mjs";
 
 export async function resolveCommune(postalCode, name) {
-  const url = `https://geo.api.gouv.fr/communes?codePostal=${postalCode}&fields=nom,code,centre,bbox`;
+  const params = new URLSearchParams({ codePostal: postalCode, fields: "nom,code,centre,bbox" });
+  const url = `https://geo.api.gouv.fr/communes?${params}`;
   const list = await fetchJson(url);
   const found = list.find((c) => c.nom.toLowerCase() === name.toLowerCase());
   if (!found) {

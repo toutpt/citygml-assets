@@ -62,6 +62,8 @@ export function largestPolygon(geom) {
 }
 
 export function centroidOfGeometry(geom) {
+  if (!geom) return null;
+  if (geom.type === "Point") return geom.coordinates;
   const poly = largestPolygon(geom);
   return poly ? ringCentroid(poly[0]) : null;
 }
@@ -92,8 +94,10 @@ export function pointInGeometry(pt, geom) {
 }
 
 // Mean z of the exterior ring vertices (BD TOPO footprints are 3D).
+// Implausible z values (z < 0, e.g. the -1000 "no z" sentinel used by BD TOPO)
+// are ignored; returns null when no valid z remains.
 export function meanZOfPolygon(poly) {
-  const zs = poly[0].filter((c) => c.length > 2).map((c) => c[2]);
+  const zs = poly[0].filter((c) => c.length > 2 && c[2] >= 0).map((c) => c[2]);
   if (zs.length === 0) return null;
   return zs.reduce((a, b) => a + b, 0) / zs.length;
 }

@@ -8,13 +8,13 @@
 
 - Bâti du bourg en **LOD2** CityGML 3.0, généré depuis les archétypes de `assets/typology/` instanciés par `ImplicitGeometry`.
 - Chaque bâtiment typé : code TABULA + ID-RNB (quand disponible).
-- Livrables : `*.gml` (CityGML 3.0) + `*.city.json` (CityJSON 2.0), chargeables dans `viewer/`.
+- Livrables : `*.gml` (CityGML 3.0) + `*.cityjson` (CityJSON 2.0), chargeables dans `viewer/`.
 
 ## Données sources (ouvertes)
 
 | Donnée | Source |
 |---|---|
-| Bâtiments 3D (hauteur, altimétrie) | IGN BD TOPO® v3.5 — WFS Géoplateforme `gpf-data-wfs:batiment` (Licence Ouverte) |
+| Bâtiments 3D (hauteur, altimétrie) | IGN BD TOPO® v3 — WFS Géoplateforme `https://data.geopf.fr/wfs`, couche `BDTOPO_V3:batiment` (Licence Ouverte) |
 | Emprises au sol | Cadastre DGFiP |
 | Identifiants bâtiment | RNB (CSTB) — API RNB |
 | Attributs bâtiment | BDNB (CSTB) par ID-RNB |

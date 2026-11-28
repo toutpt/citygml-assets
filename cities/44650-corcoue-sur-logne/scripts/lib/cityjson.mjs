@@ -41,14 +41,17 @@ export function buildCityJson(buildings, title) {
       ],
     };
   }
+  // With zero buildings the extent stays at +/-Infinity, which JSON.stringify
+  // would emit as null (invalid CityJSON): omit geographicalExtent then.
+  const metadata = {
+    title,
+    referenceSystem: "http://www.opengis.net/def/crs/EPSG/0/2154",
+  };
+  if (vertices.length > 0) metadata.geographicalExtent = extent;
   return {
     type: "CityJSON",
     version: "2.0",
-    metadata: {
-      title,
-      referenceSystem: "http://www.opengis.net/def/crs/EPSG/0/2154",
-      geographicalExtent: extent,
-    },
+    metadata,
     transform: { scale: [1, 1, 1], translate: [0, 0, 0] },
     CityObjects,
     vertices,

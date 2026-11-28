@@ -61,7 +61,15 @@ function buildOne(feature, ctx) {
   if (!ctx.archetypes.has(file)) throw new Error(`archetype missing: ${file}`);
   const arch = ctx.archetypes.get(file);
   const dims = arch.attributes.dimensions;
-  const z0 = num(p.altitude_minimale_sol) ?? meanZOfPolygon(poly) ?? 0;
+  // Base z fallback chain: BD TOPO ground altitude, then the footprint vertex
+  // z (sentinel-free, see meanZOfPolygon), then the roof-min altitude, then a
+  // commune-level ground z, then 0.
+  const z0 =
+    num(p.altitude_minimale_sol) ??
+    meanZOfPolygon(poly) ??
+    num(p.altitude_minimale_toit) ??
+    ctx.groundZ ??
+    0;
   const hauteur = num(p.hauteur);
   const sx = bb[2] - bb[0] > 0 && dims.length > 0 ? (bb[2] - bb[0]) / dims.length : 1;
   const sy = bb[3] - bb[1] > 0 && dims.width > 0 ? (bb[3] - bb[1]) / dims.width : 1;
@@ -112,12 +120,22 @@ async function main() {
     archetypes.set(file, await loadArchetype(file));
   }
 
+  // Commune-level ground z: lowest valid altitude_minimale_sol of the BD TOPO
+  // file (BD TOPO sets it to null and the vertex z to -1000 when no altimetry
+  // is available, so those are not usable as ground z).
+  let groundZ = null;
+  for (const f of bdtopo.features) {
+    const z = num(f.properties?.altitude_minimale_sol);
+    if (z !== null && z >= 0 && (groundZ === null || z < groundZ)) groundZ = z;
+  }
+
   const ctx = {
     cadastre,
     rnb,
     rnbIndex,
     archetypes,
     defaultPeriod: opts["default-period"],
+    groundZ,
     buildings: [],
   };
   for (const f of bdtopo.features) {

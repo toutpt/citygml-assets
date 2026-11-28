@@ -10,7 +10,7 @@ import { parseArgs, printHelp } from "./lib/args.mjs";
 import { fetchJson } from "./lib/http.mjs";
 import { resolveCommune, communeBbox4326, communeContour2154 } from "./lib/commune.mjs";
 import { projectCoord } from "./lib/proj.mjs";
-import { pointInGeometry } from "./lib/geo.mjs";
+import { centroidOfGeometry, pointInGeometry } from "./lib/geo.mjs";
 import { CITY, RAW, POSTAL_CODE, COMMUNE_NAME } from "./lib/paths.mjs";
 
 const SCRIPT = "cities/44650-corcoue-sur-logne/scripts/fetch_rnb.mjs";
@@ -59,12 +59,23 @@ async function main() {
     const data = await fetchJson(url, 60000);
     let got = (data.results ?? []).map(toFeature);
     if (contour) {
-      got = got.filter((f) => f.geometry?.type === "Point" && pointInGeometry(projectCoord(f.geometry.coordinates), contour));
+      // Any geometry type: test the projected centroid (point itself for a
+      // Point, polygon centroid otherwise) against the commune contour.
+      const before = got.length;
+      got = got.filter((f) => {
+        const c = f.geometry ? centroidOfGeometry(f.geometry) : null;
+        return c !== null && pointInGeometry(projectCoord(c), contour);
+      });
+      console.log(`  contour filter: dropped ${before - got.length} outside the commune`);
     }
     features.push(...got);
     pages++;
     console.log(`  page ${pages}: +${got.length} (total ${features.length})`);
     url = data.next ?? null;
+    // Never follow a pagination URL pointing outside the RNB API origin.
+    if (url && new URL(url).host !== new URL(API).host) {
+      throw new Error(`refusing pagination URL on foreign host: ${url}`);
+    }
     if ((data.results ?? []).length === 0) break;
   }
 
