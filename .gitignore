@@ -2,6 +2,9 @@
 cities/*/data/raw/
 cities/*/data/tmp/
 
+# Schémas XSD officiels mis en cache par assets/citygml/fetch_schemas.sh
+assets/citygml/schemas/
+
 # Artefacts générés volumineux
 *.city.jsonl
 !assets/**/*.city.jsonl

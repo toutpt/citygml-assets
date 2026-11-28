@@ -7,6 +7,6 @@ Deux collections d'assets, alignées sur la dernière version du standard **OGC 
 
 ## Schémas XSD (décision du 28 novembre 2026)
 
-Les schémas XSD officiels de CityGML 3.0 ne sont **pas embarqués** dans ce dépôt : on référence le dépôt officiel `CityGML-3.0Encodings` (opengeospatial, licence Apache 2.0) et on télécharge les schémas à la volée pour valider les fichiers produits. Une copie pourra être embarquée plus tard si la validation hors ligne devient nécessaire.
+Les schémas XSD officiels de CityGML 3.0 ne sont **pas embarqués** dans ce dépôt : on référence le dépôt officiel (opengeospatial, licence Apache 2.0) et on télécharge les schémas à la volée pour valider les fichiers produits. Pour valider un fichier CityGML/GML, lancer d'abord `citygml/fetch_schemas.sh`, qui télécharge les XSD officiels dans `citygml/schemas/` (cache non versionné, voir `.gitignore`). Une copie pourra être embarquée plus tard si la validation hors ligne devient nécessaire.
 
 Formats cibles : CityGML 3.0/GML (échange canonique) et CityJSON 2.0 (import dans la 3DCityDB et le web).
