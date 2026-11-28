@@ -8,10 +8,10 @@ Légende des types : SFH = maison individuelle, TH = maison mitoyenne, MFH = pet
 
 ## SFH : maison individuelle (priorité 1)
 
-* [ ] SFH, avant 1948
-* [ ] SFH, 1949 à 1967
-* [ ] SFH, 1968 à 1974
-* [ ] SFH, 1975 à 1981
+* [x] SFH, avant 1948
+* [x] SFH, 1949 à 1967
+* [x] SFH, 1968 à 1974
+* [x] SFH, 1975 à 1981
 * [ ] SFH, 1982 à 1989
 * [ ] SFH, 1990 à 1999
 * [ ] SFH, 2000 à 2005
