@@ -1,0 +1,352 @@
+{
+  "type": "CityJSON",
+  "version": "2.0",
+  "metadata": {
+    "title": "Archétype TABULA AB 1949 à 1967 (AB.02) — CityJSON 2.0 export",
+    "referenceSystem": "http://www.opengis.net/def/crs/EPSG/0/2154",
+    "geographicalExtent": [
+      2399985,
+      6699985,
+      0,
+      2400026,
+      6700015,
+      15
+    ]
+  },
+  "transform": {
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "translate": [
+      0,
+      0,
+      0
+    ]
+  },
+  "CityObjects": {
+    "bldg-instance-1": {
+      "type": "Building",
+      "attributes": {
+        "archetypeId": "AB_1949-1967",
+        "tabulaCode": "AB.02",
+        "tabulaType": "AB",
+        "constructionPeriod": "1949 à 1967",
+        "roofType": "FLAT_ROOF",
+        "storeysAboveGround": 5,
+        "dimensions": {
+          "length": 30,
+          "width": 12,
+          "wallHeight": 15,
+          "ridgeHeight": 15
+        },
+        "source": "TABULA/EPISCOPE",
+        "implicitGeometryMatrix": [
+          1,
+          0,
+          0,
+          2400000,
+          0,
+          1,
+          0,
+          6700000,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "geometry": [
+        {
+          "type": "Solid",
+          "lod": "2",
+          "boundaries": [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                0
+              ],
+              [
+                0,
+                1,
+                5,
+                4,
+                0
+              ],
+              [
+                1,
+                2,
+                6,
+                5,
+                1
+              ],
+              [
+                2,
+                3,
+                7,
+                6,
+                2
+              ],
+              [
+                3,
+                0,
+                4,
+                7,
+                3
+              ],
+              [
+                4,
+                5,
+                6,
+                7,
+                4
+              ]
+            ]
+          ],
+          "semantics": {
+            "surfaces": [
+              {
+                "type": "GroundSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "RoofSurface"
+              }
+            ],
+            "values": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "bldg-instance-2": {
+      "type": "Building",
+      "attributes": {
+        "archetypeId": "AB_1949-1967",
+        "tabulaCode": "AB.02",
+        "tabulaType": "AB",
+        "constructionPeriod": "1949 à 1967",
+        "roofType": "FLAT_ROOF",
+        "storeysAboveGround": 5,
+        "dimensions": {
+          "length": 30,
+          "width": 12,
+          "wallHeight": 15,
+          "ridgeHeight": 15
+        },
+        "source": "TABULA/EPISCOPE",
+        "implicitGeometryMatrix": [
+          0,
+          -1,
+          0,
+          2400020,
+          1,
+          0,
+          0,
+          6700000,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "geometry": [
+        {
+          "type": "Solid",
+          "lod": "2",
+          "boundaries": [
+            [
+              [
+                8,
+                9,
+                10,
+                11,
+                8
+              ],
+              [
+                8,
+                9,
+                13,
+                12,
+                8
+              ],
+              [
+                9,
+                10,
+                14,
+                13,
+                9
+              ],
+              [
+                10,
+                11,
+                15,
+                14,
+                10
+              ],
+              [
+                11,
+                8,
+                12,
+                15,
+                11
+              ],
+              [
+                12,
+                13,
+                14,
+                15,
+                12
+              ]
+            ]
+          ],
+          "semantics": {
+            "surfaces": [
+              {
+                "type": "GroundSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "WallSurface"
+              },
+              {
+                "type": "RoofSurface"
+              }
+            ],
+            "values": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "vertices": [
+    [
+      2399985,
+      6699994,
+      0
+    ],
+    [
+      2400015,
+      6699994,
+      0
+    ],
+    [
+      2400015,
+      6700006,
+      0
+    ],
+    [
+      2399985,
+      6700006,
+      0
+    ],
+    [
+      2399985,
+      6699994,
+      15
+    ],
+    [
+      2400015,
+      6699994,
+      15
+    ],
+    [
+      2400015,
+      6700006,
+      15
+    ],
+    [
+      2399985,
+      6700006,
+      15
+    ],
+    [
+      2400026,
+      6699985,
+      0
+    ],
+    [
+      2400026,
+      6700015,
+      0
+    ],
+    [
+      2400014,
+      6700015,
+      0
+    ],
+    [
+      2400014,
+      6699985,
+      0
+    ],
+    [
+      2400026,
+      6699985,
+      15
+    ],
+    [
+      2400026,
+      6700015,
+      15
+    ],
+    [
+      2400014,
+      6700015,
+      15
+    ],
+    [
+      2400014,
+      6699985,
+      15
+    ]
+  ]
+}

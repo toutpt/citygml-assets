@@ -7,7 +7,7 @@ Archétypes 3D de la typologie résidentielle française TABULA/EPISCOPE, modél
 ```
 typology/
 ├── poc/                       spike historique (ne pas modifier)
-├── archetypes/                archétypes produits (9 SFH produits)
+├── archetypes/                archétypes produits (36 archétypes : SFH, TH, MFH, AB × 9 périodes)
 ├── scripts/generate_archetype.mjs   générateur paramétrique
 ├── template_archetype.gml / .cityjson   modèle d'archétype documenté
 └── checklist_typologie_fr.md  suivi des 36 classes TABULA
@@ -47,6 +47,22 @@ Paramètres géométriques : `--length` (m), `--width` (m), `--wall-height` (m),
 | `archetypes/sfh_2000-2005` | SFH.07 | 2000 à 2005 | 10 × 8 m | 2,5 m | 4 m |
 | `archetypes/sfh_2006-2012` | SFH.08 | 2006 à 2012 | 10 × 8 m | 2,5 m | 4 m |
 | `archetypes/sfh_apres2012` | SFH.09 | après 2012 | 10 × 8 m | 2,5 m | 4 m |
+| `archetypes/th_avant1948` | TH.01 | avant 1948 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_1949-1967` | TH.02 | 1949 à 1967 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_1968-1974` | TH.03 | 1968 à 1974 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_1975-1981` | TH.04 | 1975 à 1981 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_1982-1989` | TH.05 | 1982 à 1989 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_1990-1999` | TH.06 | 1990 à 1999 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_2000-2005` | TH.07 | 2000 à 2005 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_2006-2012` | TH.08 | 2006 à 2012 | 6 × 5 m | 2,8 m | 4,5 m |
+| `archetypes/th_apres2012` | TH.09 | après 2012 | 6 × 5 m | 2,8 m | 4,5 m |
+
+Les 18 autres archétypes (`mfh_*`, `ab_*` × 9 périodes) utilisent les dimensions par défaut du générateur pour chaque type :
+
+| Type | Empreinte | Hauteur mur | Toit |
+|---|---|---|---|
+| MFH (petit collectif) | 12 × 10 m | 9 m | plat |
+| AB (barre) | 30 × 12 m | 15 m | plat |
 
 ## Validation
 
