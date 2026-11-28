@@ -66,6 +66,7 @@ Il n'existe pas de bibliothèque ouverte « clés en main » d'archétypes 3D fr
 | Emprises au sol | Cadastre DGFiP | Licence ouverte |
 | Identifiant bâtiment | RNB (CSTB), API RNB | Ouverte |
 | Typologie | TABULA/EPISCOPE France (episcope.eu) | Mention de source requise |
+| Relief du sol (MNT / heightmap) | IGN RGE ALTI® / MNT LiDAR HD, voir [PRD002](prd002_heightmap_terrain_france.md) | Licence Ouverte |
 
 ## Critères de succès
 
