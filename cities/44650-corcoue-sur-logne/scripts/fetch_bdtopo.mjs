@@ -23,7 +23,7 @@ const SPEC = {
   "postal-code": { default: POSTAL_CODE, help: "postal code used to resolve the commune via geo.api.gouv.fr" },
   nom: { default: COMMUNE_NAME, help: "commune name (picks one holder of the postal code)" },
   radius: { default: 0, num: true, help: "if > 0, restrict to a disc of this radius (m) around the commune centre instead of the commune bbox" },
-  max: { default: 2000, num: true, help: "max number of buildings to download" },
+  max: { default: 2000, num: true, help: "max number of buildings to download (<= 0 or invalid = all)" },
   page: { default: 500, num: true, help: "WFS page size (count parameter)" },
   cql: { default: "", help: "optional extra CQL_FILTER (e.g. construction_legere=false)" },
   "keep-outside": { flag: true, default: false, help: "do not filter out buildings whose centroid is outside the commune contour" },
@@ -69,10 +69,13 @@ async function main() {
   console.log(`BBOX EPSG:2154: ${bbox.map((n) => n.toFixed(1)).join(", ")}`);
 
   const features = [];
+  // Match generate_city.mjs semantics: --max <= 0 or non-finite (e.g. NaN
+  // from "--max abc") means unlimited; positive values cap the download.
+  const max = Number.isFinite(opts.max) && opts.max > 0 ? opts.max : Infinity;
   let startIndex = 0;
   let matched = Infinity;
-  while (features.length < opts.max && startIndex < matched) {
-    const count = Math.min(opts.page, opts.max - features.length);
+  while (features.length < max && startIndex < matched) {
+    const count = Math.min(opts.page, max - features.length);
     const data = await fetchPage(bbox, count, startIndex, opts.cql);
     matched = data.numberMatched ?? data.totalFeatures ?? 0;
     const got = data.features ?? [];

@@ -72,9 +72,10 @@ async function main() {
     pages++;
     console.log(`  page ${pages}: +${got.length} (total ${features.length})`);
     url = data.next ?? null;
-    // Never follow a pagination URL pointing outside the RNB API origin.
-    if (url && new URL(url).host !== new URL(API).host) {
-      throw new Error(`refusing pagination URL on foreign host: ${url}`);
+    // Never follow a pagination URL outside the RNB API origin: a host-only
+    // comparison would still allow a same-host http:// scheme downgrade.
+    if (url && new URL(url).origin !== new URL(API).origin) {
+      throw new Error(`refusing pagination URL on foreign origin: ${url}`);
     }
     if ((data.results ?? []).length === 0) break;
   }
