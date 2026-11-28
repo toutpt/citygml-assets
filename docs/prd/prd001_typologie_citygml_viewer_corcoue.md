@@ -1,3 +1,14 @@
+---
+title: PRD001, typologie française en CityGML 3.0 + visualiseur + ville pilote Corcoué-sur-Logne (44650)
+date: 2026-11-28
+slug: prd001_typologie_citygml_viewer_corcoue
+tags:
+  - prd
+status: draft
+depends_on: []
+integrations: []
+---
+
 # PRD001 : typologie française en CityGML 3.0 + visualiseur + ville pilote Corcoué-sur-Logne (44650)
 
 * Date : 28 novembre 2026
